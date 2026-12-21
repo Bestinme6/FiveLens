@@ -1,0 +1,23 @@
+{
+  "seed": 42,
+  "shots": 2,
+  "val": 3,
+  "cal": 4,
+  "pool": 8,
+  "test": 3,
+  "batch": 16,
+  "prompt_steps": 2,
+  "steps": 3,
+  "rank": 2,
+  "alpha": 4,
+  "bottleneck": 16,
+  "blend": 0.25,
+  "epochs": 2,
+  "temperature": 3,
+  "robust_epochs": 1,
+  "eps": [
+    4
+  ],
+  "pgd": 2,
+  "retain": 0.95
+}

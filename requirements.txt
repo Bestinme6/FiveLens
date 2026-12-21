@@ -1,0 +1,5 @@
+torch==2.5.1
+numpy==1.26.4
+Pillow>=10,<13
+ftfy>=6.1,<7
+regex>=2023.0

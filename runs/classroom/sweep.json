@@ -1,0 +1,590 @@
+[
+  {
+    "seed": 11,
+    "shots": 1,
+    "model": "Zero",
+    "val": 0.9083333611488342,
+    "accuracy": 0.9166666865348816
+  },
+  {
+    "seed": 11,
+    "shots": 1,
+    "model": "Templates",
+    "val": 0.9083333611488342,
+    "accuracy": 0.9236111044883728
+  },
+  {
+    "seed": 11,
+    "shots": 1,
+    "model": "CoOp",
+    "val": 0.9416666626930237,
+    "accuracy": 0.9236111044883728
+  },
+  {
+    "seed": 11,
+    "shots": 1,
+    "model": "Adapter",
+    "val": 0.9416666626930237,
+    "accuracy": 0.9375
+  },
+  {
+    "seed": 11,
+    "shots": 1,
+    "model": "LoRA",
+    "val": 0.9416666626930237,
+    "accuracy": 0.9201388955116272
+  },
+  {
+    "seed": 11,
+    "shots": 1,
+    "model": "Tip",
+    "val": 0.9166666865348816,
+    "accuracy": 0.9166666865348816
+  },
+  {
+    "seed": 11,
+    "shots": 1,
+    "model": "Teacher",
+    "val": 0.9416666626930237,
+    "accuracy": 0.9340277910232544
+  },
+  {
+    "seed": 11,
+    "shots": 4,
+    "model": "Zero",
+    "val": 0.9083333611488342,
+    "accuracy": 0.9166666865348816
+  },
+  {
+    "seed": 11,
+    "shots": 4,
+    "model": "Templates",
+    "val": 0.9083333611488342,
+    "accuracy": 0.9236111044883728
+  },
+  {
+    "seed": 11,
+    "shots": 4,
+    "model": "CoOp",
+    "val": 0.9416666626930237,
+    "accuracy": 0.9305555820465088
+  },
+  {
+    "seed": 11,
+    "shots": 4,
+    "model": "Adapter",
+    "val": 0.9333333373069763,
+    "accuracy": 0.9236111044883728
+  },
+  {
+    "seed": 11,
+    "shots": 4,
+    "model": "LoRA",
+    "val": 0.9416666626930237,
+    "accuracy": 0.9340277910232544
+  },
+  {
+    "seed": 11,
+    "shots": 4,
+    "model": "Tip",
+    "val": 0.9333333373069763,
+    "accuracy": 0.9270833134651184
+  },
+  {
+    "seed": 11,
+    "shots": 4,
+    "model": "Teacher",
+    "val": 0.9333333373069763,
+    "accuracy": 0.9305555820465088
+  },
+  {
+    "seed": 11,
+    "shots": 8,
+    "model": "Zero",
+    "val": 0.9083333611488342,
+    "accuracy": 0.9166666865348816
+  },
+  {
+    "seed": 11,
+    "shots": 8,
+    "model": "Templates",
+    "val": 0.9083333611488342,
+    "accuracy": 0.9236111044883728
+  },
+  {
+    "seed": 11,
+    "shots": 8,
+    "model": "CoOp",
+    "val": 0.9416666626930237,
+    "accuracy": 0.9201388955116272
+  },
+  {
+    "seed": 11,
+    "shots": 8,
+    "model": "Adapter",
+    "val": 0.9416666626930237,
+    "accuracy": 0.9513888955116272
+  },
+  {
+    "seed": 11,
+    "shots": 8,
+    "model": "LoRA",
+    "val": 0.949999988079071,
+    "accuracy": 0.9375
+  },
+  {
+    "seed": 11,
+    "shots": 8,
+    "model": "Tip",
+    "val": 0.9333333373069763,
+    "accuracy": 0.9201388955116272
+  },
+  {
+    "seed": 11,
+    "shots": 8,
+    "model": "Teacher",
+    "val": 0.9416666626930237,
+    "accuracy": 0.9340277910232544
+  },
+  {
+    "seed": 11,
+    "shots": 16,
+    "model": "Zero",
+    "val": 0.9083333611488342,
+    "accuracy": 0.9166666865348816
+  },
+  {
+    "seed": 11,
+    "shots": 16,
+    "model": "Templates",
+    "val": 0.9083333611488342,
+    "accuracy": 0.9236111044883728
+  },
+  {
+    "seed": 11,
+    "shots": 16,
+    "model": "CoOp",
+    "val": 0.9416666626930237,
+    "accuracy": 0.9305555820465088
+  },
+  {
+    "seed": 11,
+    "shots": 16,
+    "model": "Adapter",
+    "val": 0.949999988079071,
+    "accuracy": 0.9513888955116272
+  },
+  {
+    "seed": 11,
+    "shots": 16,
+    "model": "LoRA",
+    "val": 0.949999988079071,
+    "accuracy": 0.9375
+  },
+  {
+    "seed": 11,
+    "shots": 16,
+    "model": "Tip",
+    "val": 0.9666666388511658,
+    "accuracy": 0.9375
+  },
+  {
+    "seed": 11,
+    "shots": 16,
+    "model": "Teacher",
+    "val": 0.9666666388511658,
+    "accuracy": 0.9513888955116272
+  },
+  {
+    "seed": 37,
+    "shots": 1,
+    "model": "Zero",
+    "val": 0.9083333611488342,
+    "accuracy": 0.9166666865348816
+  },
+  {
+    "seed": 37,
+    "shots": 1,
+    "model": "Templates",
+    "val": 0.9083333611488342,
+    "accuracy": 0.9236111044883728
+  },
+  {
+    "seed": 37,
+    "shots": 1,
+    "model": "CoOp",
+    "val": 0.9083333611488342,
+    "accuracy": 0.9131944179534912
+  },
+  {
+    "seed": 37,
+    "shots": 1,
+    "model": "Adapter",
+    "val": 0.9166666865348816,
+    "accuracy": 0.9236111044883728
+  },
+  {
+    "seed": 37,
+    "shots": 1,
+    "model": "LoRA",
+    "val": 0.9166666865348816,
+    "accuracy": 0.9131944179534912
+  },
+  {
+    "seed": 37,
+    "shots": 1,
+    "model": "Tip",
+    "val": 0.925000011920929,
+    "accuracy": 0.9305555820465088
+  },
+  {
+    "seed": 37,
+    "shots": 1,
+    "model": "Teacher",
+    "val": 0.925000011920929,
+    "accuracy": 0.9305555820465088
+  },
+  {
+    "seed": 37,
+    "shots": 4,
+    "model": "Zero",
+    "val": 0.9083333611488342,
+    "accuracy": 0.9166666865348816
+  },
+  {
+    "seed": 37,
+    "shots": 4,
+    "model": "Templates",
+    "val": 0.9083333611488342,
+    "accuracy": 0.9236111044883728
+  },
+  {
+    "seed": 37,
+    "shots": 4,
+    "model": "CoOp",
+    "val": 0.9333333373069763,
+    "accuracy": 0.9270833134651184
+  },
+  {
+    "seed": 37,
+    "shots": 4,
+    "model": "Adapter",
+    "val": 0.9416666626930237,
+    "accuracy": 0.9340277910232544
+  },
+  {
+    "seed": 37,
+    "shots": 4,
+    "model": "LoRA",
+    "val": 0.9333333373069763,
+    "accuracy": 0.9131944179534912
+  },
+  {
+    "seed": 37,
+    "shots": 4,
+    "model": "Tip",
+    "val": 0.9416666626930237,
+    "accuracy": 0.9340277910232544
+  },
+  {
+    "seed": 37,
+    "shots": 4,
+    "model": "Teacher",
+    "val": 0.9416666626930237,
+    "accuracy": 0.9409722089767456
+  },
+  {
+    "seed": 37,
+    "shots": 8,
+    "model": "Zero",
+    "val": 0.9083333611488342,
+    "accuracy": 0.9166666865348816
+  },
+  {
+    "seed": 37,
+    "shots": 8,
+    "model": "Templates",
+    "val": 0.9083333611488342,
+    "accuracy": 0.9236111044883728
+  },
+  {
+    "seed": 37,
+    "shots": 8,
+    "model": "CoOp",
+    "val": 0.9416666626930237,
+    "accuracy": 0.9236111044883728
+  },
+  {
+    "seed": 37,
+    "shots": 8,
+    "model": "Adapter",
+    "val": 0.9416666626930237,
+    "accuracy": 0.9236111044883728
+  },
+  {
+    "seed": 37,
+    "shots": 8,
+    "model": "LoRA",
+    "val": 0.949999988079071,
+    "accuracy": 0.9166666865348816
+  },
+  {
+    "seed": 37,
+    "shots": 8,
+    "model": "Tip",
+    "val": 0.9416666626930237,
+    "accuracy": 0.9375
+  },
+  {
+    "seed": 37,
+    "shots": 8,
+    "model": "Teacher",
+    "val": 0.949999988079071,
+    "accuracy": 0.9270833134651184
+  },
+  {
+    "seed": 37,
+    "shots": 16,
+    "model": "Zero",
+    "val": 0.9083333611488342,
+    "accuracy": 0.9166666865348816
+  },
+  {
+    "seed": 37,
+    "shots": 16,
+    "model": "Templates",
+    "val": 0.9083333611488342,
+    "accuracy": 0.9236111044883728
+  },
+  {
+    "seed": 37,
+    "shots": 16,
+    "model": "CoOp",
+    "val": 0.9416666626930237,
+    "accuracy": 0.9305555820465088
+  },
+  {
+    "seed": 37,
+    "shots": 16,
+    "model": "Adapter",
+    "val": 0.9583333134651184,
+    "accuracy": 0.9340277910232544
+  },
+  {
+    "seed": 37,
+    "shots": 16,
+    "model": "LoRA",
+    "val": 0.9583333134651184,
+    "accuracy": 0.9340277910232544
+  },
+  {
+    "seed": 37,
+    "shots": 16,
+    "model": "Tip",
+    "val": 0.949999988079071,
+    "accuracy": 0.9375
+  },
+  {
+    "seed": 37,
+    "shots": 16,
+    "model": "Teacher",
+    "val": 0.949999988079071,
+    "accuracy": 0.9409722089767456
+  },
+  {
+    "seed": 89,
+    "shots": 1,
+    "model": "Zero",
+    "val": 0.9083333611488342,
+    "accuracy": 0.9166666865348816
+  },
+  {
+    "seed": 89,
+    "shots": 1,
+    "model": "Templates",
+    "val": 0.9083333611488342,
+    "accuracy": 0.9236111044883728
+  },
+  {
+    "seed": 89,
+    "shots": 1,
+    "model": "CoOp",
+    "val": 0.9333333373069763,
+    "accuracy": 0.9270833134651184
+  },
+  {
+    "seed": 89,
+    "shots": 1,
+    "model": "Adapter",
+    "val": 0.925000011920929,
+    "accuracy": 0.9270833134651184
+  },
+  {
+    "seed": 89,
+    "shots": 1,
+    "model": "LoRA",
+    "val": 0.9333333373069763,
+    "accuracy": 0.9236111044883728
+  },
+  {
+    "seed": 89,
+    "shots": 1,
+    "model": "Tip",
+    "val": 0.925000011920929,
+    "accuracy": 0.9340277910232544
+  },
+  {
+    "seed": 89,
+    "shots": 1,
+    "model": "Teacher",
+    "val": 0.925000011920929,
+    "accuracy": 0.9305555820465088
+  },
+  {
+    "seed": 89,
+    "shots": 4,
+    "model": "Zero",
+    "val": 0.9083333611488342,
+    "accuracy": 0.9166666865348816
+  },
+  {
+    "seed": 89,
+    "shots": 4,
+    "model": "Templates",
+    "val": 0.9083333611488342,
+    "accuracy": 0.9236111044883728
+  },
+  {
+    "seed": 89,
+    "shots": 4,
+    "model": "CoOp",
+    "val": 0.9333333373069763,
+    "accuracy": 0.9270833134651184
+  },
+  {
+    "seed": 89,
+    "shots": 4,
+    "model": "Adapter",
+    "val": 0.925000011920929,
+    "accuracy": 0.8958333134651184
+  },
+  {
+    "seed": 89,
+    "shots": 4,
+    "model": "LoRA",
+    "val": 0.925000011920929,
+    "accuracy": 0.8993055820465088
+  },
+  {
+    "seed": 89,
+    "shots": 4,
+    "model": "Tip",
+    "val": 0.949999988079071,
+    "accuracy": 0.9409722089767456
+  },
+  {
+    "seed": 89,
+    "shots": 4,
+    "model": "Teacher",
+    "val": 0.9416666626930237,
+    "accuracy": 0.9409722089767456
+  },
+  {
+    "seed": 89,
+    "shots": 8,
+    "model": "Zero",
+    "val": 0.9083333611488342,
+    "accuracy": 0.9166666865348816
+  },
+  {
+    "seed": 89,
+    "shots": 8,
+    "model": "Templates",
+    "val": 0.9083333611488342,
+    "accuracy": 0.9236111044883728
+  },
+  {
+    "seed": 89,
+    "shots": 8,
+    "model": "CoOp",
+    "val": 0.9333333373069763,
+    "accuracy": 0.9236111044883728
+  },
+  {
+    "seed": 89,
+    "shots": 8,
+    "model": "Adapter",
+    "val": 0.9166666865348816,
+    "accuracy": 0.9166666865348816
+  },
+  {
+    "seed": 89,
+    "shots": 8,
+    "model": "LoRA",
+    "val": 0.9166666865348816,
+    "accuracy": 0.90625
+  },
+  {
+    "seed": 89,
+    "shots": 8,
+    "model": "Tip",
+    "val": 0.9333333373069763,
+    "accuracy": 0.9305555820465088
+  },
+  {
+    "seed": 89,
+    "shots": 8,
+    "model": "Teacher",
+    "val": 0.9333333373069763,
+    "accuracy": 0.9270833134651184
+  },
+  {
+    "seed": 89,
+    "shots": 16,
+    "model": "Zero",
+    "val": 0.9083333611488342,
+    "accuracy": 0.9166666865348816
+  },
+  {
+    "seed": 89,
+    "shots": 16,
+    "model": "Templates",
+    "val": 0.9083333611488342,
+    "accuracy": 0.9236111044883728
+  },
+  {
+    "seed": 89,
+    "shots": 16,
+    "model": "CoOp",
+    "val": 0.9333333373069763,
+    "accuracy": 0.9236111044883728
+  },
+  {
+    "seed": 89,
+    "shots": 16,
+    "model": "Adapter",
+    "val": 0.925000011920929,
+    "accuracy": 0.9201388955116272
+  },
+  {
+    "seed": 89,
+    "shots": 16,
+    "model": "LoRA",
+    "val": 0.925000011920929,
+    "accuracy": 0.9270833134651184
+  },
+  {
+    "seed": 89,
+    "shots": 16,
+    "model": "Tip",
+    "val": 0.9583333134651184,
+    "accuracy": 0.9340277910232544
+  },
+  {
+    "seed": 89,
+    "shots": 16,
+    "model": "Teacher",
+    "val": 0.949999988079071,
+    "accuracy": 0.9375
+  }
+]

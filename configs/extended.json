@@ -1,0 +1,26 @@
+{
+  "seed": 2026,
+  "shots": 16,
+  "val": 64,
+  "cal": 100,
+  "pool": 700,
+  "test": 200,
+  "batch": 24,
+  "prompt_steps": 30,
+  "steps": 120,
+  "rank": 8,
+  "alpha": 16,
+  "bottleneck": 128,
+  "blend": 0.25,
+  "epochs": 50,
+  "temperature": 3,
+  "robust_epochs": 10,
+  "eps": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "pgd": 12,
+  "retain": 0.95
+}
